@@ -11,8 +11,8 @@
 # Images pinned by digest (multi-arch index digests). Update tag and digest
 # together: `docker buildx imagetools inspect <image>:<tag>` ("Digest:" line).
 # Backend and frontend must be the same mempool version.
-ARG MEMPOOL_BACKEND=mempool/backend:v3.3.2@sha256:c358a20591285f77fb11e6f2502441e6b15bc7dd8282433e09bfd948b8ab0aa8
-ARG MEMPOOL_FRONTEND=mempool/frontend:v3.3.2@sha256:83c5d1e20cd4fad358584f5921ca547d69ab80162d0e2f3138c2d142a91dbadd
+ARG MEMPOOL_BACKEND=mempool/backend:v3.3.3@sha256:04d5c2d3915c298dbee68a9ca658b93151ddaa1759624086f12209f73f1ea052
+ARG MEMPOOL_FRONTEND=mempool/frontend:v3.3.3@sha256:49aec869015fabe7b913b1bd27d1b91e680b90ace1ef27634e26452ca5a90082
 ARG DEBIAN_IMAGE=debian:bookworm-20261027-slim@sha256:99c0b25c46d0214d5a2091092e7908907dcaecd6a962cde0ac700acee222b6f3
 
 FROM --platform=linux/amd64 ${MEMPOOL_BACKEND} AS backend
